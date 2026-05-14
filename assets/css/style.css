@@ -1,0 +1,41 @@
+body {
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #212529;
+    color: white;
+    padding: 15px;
+}
+
+.sidebar a {
+    color: white;
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.sidebar a:hover {
+    background: #343a40;
+}
+
+/* Main content */
+.main-content {
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    border-radius: 10px;
+    border: none;
+}
+
+/* Buttons spacing */
+.btn {
+    border-radius: 6px;
+}
